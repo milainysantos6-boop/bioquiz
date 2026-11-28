@@ -31,4 +31,4 @@ dart run
 - Mensagem de desempenho.
 
 ## Uso de Inteligência Artificial
-A Inteligência Artificial foi utilizada como apoio durante o desenvolvimento, auxiliando na compreensão da linguagem Dart, na identificação e correção de erros e na organização do código. A implementação e os testes foram realizados pela mim.
+A Inteligência Artificial foi utilizada como apoio durante o desenvolvimento, auxiliando na compreensão da linguagem Dart, na identificação e correção de erros e na organização do código. A implementação e os testes foram realizados por mim.
